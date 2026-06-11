@@ -40,7 +40,7 @@ Michaela Hofer, 2025
 - Exercise[1 Part1](exercise1_part1.md) 
 - Exercise[1 Part2](exercise1_part2.md) : description of basic git commands, git status changes
 - Exercise[1 Part3](exercise1_part3.md) : short description over a GitHub Project (Focus to-do)
-- ![Exercise1 project-branch](./resources/Images/ex1_1.png)
+![Exercise1 project-branch](./resources/images/ex1_1.png)
 
 ### Author:
 - [Michaela Hofer Github](https://github.com/MichaelaHofer1)
