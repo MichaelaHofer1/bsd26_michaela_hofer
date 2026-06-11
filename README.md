@@ -35,6 +35,11 @@ Hangmen is a game, that can be played via the command line. The goal is to find 
 ## Author
 Michaela Hofer, 2025
 
-## Uebung
+
+# Uebung
 - Exercise[1 Part1](exercise1_part1.md) 
 - Exercise[1 Part2](exercise1_part2.md) : description of basic git commands, git status changes
+
+### Author:
+- [Michaela Hofer Github](https://github.com/MichaelaHofer1)
+- [Campus02](https://www.campus02.at/)

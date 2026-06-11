@@ -17,5 +17,5 @@ Auf Bäumen verbringen sie auch die Nacht, um vor Raubtieren geschützt zu sein.
 
 [Schloss Eggenberg](https://www.museum-joanneum.at/schloss-eggenberg-prunkraeume-und-gaerten)
 
-![ein Pfau der ein Rad schlägt](./imgs/pfau-rad.jpg)
-![Pfau sitzt auf einer Mauer](./imgs/pfau-sitzend.jpg)
+![ein Pfau der ein Rad schlägt](./resources/ex1_part1/pfau-rad.jpg)
+![Pfau sitzt auf einer Mauer](./resources/ex1_part1/pfau-sitzend.jpg)
