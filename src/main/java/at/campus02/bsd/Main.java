@@ -1,4 +1,4 @@
-package at.campus02.bds;
+package at.campus02.bsd;
 
 public class Main {
 
@@ -8,12 +8,13 @@ public class Main {
         Double resultAdd = calculator.add(2,3.5);
         Double resultSub = calculator.subtract(3.5,1.0);
         Double resultDiv = calculator.divide(7,2);
-        Double resultMul = calculator.multiply(2,4.5);
+        Double resultMul = calculator.multiply(2,5.5);
 
         System.out.println("Add: " + resultAdd);
         System.out.println("Substract: " + resultSub);
         System.out.println("Divide: " + resultDiv);
         System.out.println("Multiply: " + resultMul);
+        System.out.println("Michaela Hofer");
     }
 }
 

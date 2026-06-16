@@ -7,3 +7,7 @@
 4. added Calculator.java and Main.java file, run it
 5. new directory target appeared:
 ![target-directory](./resources/images/ex2_1.png)
+6. added build-block to pom.xml, built maven project
+![build success](./resources/images/ex2_2.png)
+7. run project via "mvn exec:java"
+![mvn exec:java](./resources/images/ex2_3.png)

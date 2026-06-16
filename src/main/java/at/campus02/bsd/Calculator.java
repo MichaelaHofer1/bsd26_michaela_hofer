@@ -2,7 +2,7 @@
 // Author:      Michaela Hofer
 // las-change:  16-06-2026
 
-package at.campus02.bds;
+package at.campus02.bsd;
 
 public class Calculator {
 
