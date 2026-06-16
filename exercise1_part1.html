@@ -1,0 +1,56 @@
+<h1 id="hangmen">Hangmen</h1>
+<p>Hangmen is a game, that can be played via the command line. The goal
+is to find out the correct word withhin the first 11 guesses. Otherwise
+the stick figure will die</p>
+<hr />
+<h2 id="build-with">Build with</h2>
+<ul>
+<li>Java</li>
+</ul>
+<h2 id="features">Features</h2>
+<ul>
+<li>Java classes for reading input from the command line, comparing the
+letters to the current word and the game logic</li>
+<li>a file with all possible words where one is randomly selected
+from</li>
+</ul>
+<h2 id="installation-guide">Installation Guide</h2>
+<ol type="1">
+<li>open the hangmen.zip file in IntelliJ</li>
+<li>modify the run configuration with the relative path to the word.txt
+file</li>
+<li>Start the programm with the play button and interact with the game
+over the command line</li>
+</ol>
+<h2 id="how-to-play">How to Play</h2>
+<ol type="1">
+<li>start the game</li>
+<li>Guess your fist character</li>
+<li>Figure out the correct word</li>
+</ol>
+<h2 id="classes">Classes</h2>
+<ul>
+<li><p><strong>Gallows.java</strong>: class that generated an ASCII art
+gallow with a stick figure. The gallow is created one character after
+the other every time the player guesses a wrong character.</p></li>
+<li><p><strong>GameInteraction.java</strong>: class that askes the
+player for a new character and checks if it’s correct or not. Also
+prints how many guesses are left before the player looses.</p></li>
+<li><p><strong>GameLogic.java</strong>: starts the game, prints the word
+with the yet missing characters as a underline. Adds the correct
+characters to the word after they’ve been guessed. Prints out an
+error-message if the guess was wrong.</p></li>
+<li><p><strong>Words.java</strong>: class that reads the words from the
+words.txt file, shuffles them and selects the first one to be the
+current word.</p></li>
+<li><p><strong>Hangmen.java</strong>: main class that starts the
+programm and catches errors if the word-filename is wrong, the file does
+not exist, is empty or currupt.</p></li>
+</ul>
+<h2 id="author">Author</h2>
+<p>Michaela Hofer, 2025</p>
+<h2 id="uebung">Uebung</h2>
+<ul>
+<li>Exercise<a href="exercise1_part1.md">1 Part1</a></li>
+<li>Exercise<a href="">2 Part2</a></li>
+</ul>
