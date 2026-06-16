@@ -11,10 +11,10 @@ public class Main {
     public static void main(String[] args) {
         Calculator calculator = new Calculator();
 
-        Double resultAdd = calculator.add(2,3.5);
-        Double resultSub = calculator.subtract(3.5,1.0);
-        Double resultDiv = calculator.divide(7,2);
-        Double resultMul = calculator.multiply(2,5.5);
+        Double resultAdd = calculator.add(2,4.7);
+        Double resultSub = calculator.subtract(3.5,8.0);
+        Double resultDiv = calculator.divide(7,3);
+        Double resultMul = calculator.multiply(12,3.5);
 
         System.out.println("Add: " + resultAdd);
         logger.info("info-logger");

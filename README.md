@@ -41,6 +41,7 @@ Michaela Hofer, 2026
 - Exercise[1 Part2](exercise1_part2.md) : description of basic git commands, git status changes
 - Exercise[1 Part3](exercise1_part3.md) : short description over a GitHub Project (Focus to-do)
 ![Exercise1 project-branch](./resources/images/ex1_1.png)
+- Template Log[Template Log](src/main/resources/log4j2.xml.template)
 
 ### Author:
 - [Michaela Hofer Github](https://github.com/MichaelaHofer1)
