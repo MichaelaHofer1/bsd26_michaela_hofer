@@ -11,3 +11,6 @@
 ![build success](./resources/images/ex2_2.png)
 7. run project via "mvn exec:java"
 ![mvn exec:java](./resources/images/ex2_3.png)
+8. added log4j2.xml dependency, created Logger-Object and added logger.info and logger.error 
+-> saw nothing in the console, because log.error was in try-catch block 
+![log.error](./resources/images/log-error.png)

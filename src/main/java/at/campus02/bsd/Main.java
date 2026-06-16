@@ -1,6 +1,12 @@
 package at.campus02.bsd;
 
+import org.apache.logging.log4j.LogManager;
+
+import org.apache.logging.log4j.Logger;
+
 public class Main {
+
+    private static final Logger logger = LogManager.getLogger(Main.class);
 
     public static void main(String[] args) {
         Calculator calculator = new Calculator();
@@ -11,10 +17,19 @@ public class Main {
         Double resultMul = calculator.multiply(2,5.5);
 
         System.out.println("Add: " + resultAdd);
-        System.out.println("Substract: " + resultSub);
-        System.out.println("Divide: " + resultDiv);
+        logger.info("info-logger");
+        System.out.println("Subtract: " + resultSub);
         System.out.println("Multiply: " + resultMul);
+
+        logger.error("division by zero!");
+        try {
+            System.out.println("Divide: " + resultDiv);
+
+        } catch (Exception e) {
+
+        }
         System.out.println("Michaela Hofer");
+
     }
 }
 
