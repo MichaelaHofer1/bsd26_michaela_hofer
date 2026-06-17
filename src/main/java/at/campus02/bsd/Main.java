@@ -11,23 +11,17 @@ public class Main {
     public static void main(String[] args) {
         Calculator calculator = new Calculator();
 
-        Double resultAdd = calculator.add(2,4.7);
-        Double resultSub = calculator.subtract(3.5,8.0);
-        Double resultDiv = calculator.divide(7,3);
-        Double resultMul = calculator.multiply(12,3.5);
+        Double resultAdd = calculator.add(2, 0);
+        Double resultSub = calculator.subtract(0, -3);
+        Double resultDiv = calculator.divide(8, -78);
+        Double resultMul = calculator.multiply(14,2);
 
         System.out.println("Add: " + resultAdd);
         logger.info("info-logger");
         System.out.println("Subtract: " + resultSub);
         System.out.println("Multiply: " + resultMul);
+        System.out.println("Divide: " + resultDiv);
 
-        logger.error("division by zero!");
-        try {
-            System.out.println("Divide: " + resultDiv);
-
-        } catch (Exception e) {
-
-        }
         System.out.println("Michaela Hofer");
 
     }
