@@ -1,13 +1,13 @@
 // description: basic calculator class
 // Author:      Michaela Hofer
-// las-change:  16-06-2026
+// las-change:  17-06-2026
 
 package at.campus02.bsd;
 
 public class Calculator {
 
     public Calculator(){
-
+        
     }
 
     public double add(double number1, double number2){
