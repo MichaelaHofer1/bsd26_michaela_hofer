@@ -24,7 +24,6 @@
                     <release>25</release>
                 </configuration>
             </plugin>
-
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>exec-maven-plugin</artifactId>
@@ -33,7 +32,6 @@
                     <mainClass>at.campus02.bsd.Main</mainClass>
                 </configuration>
             </plugin>
-
         </plugins>
     </build>
 </project>

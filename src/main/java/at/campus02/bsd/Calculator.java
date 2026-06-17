@@ -7,7 +7,7 @@ package at.campus02.bsd;
 public class Calculator {
 
     public Calculator(){
-        
+
     }
 
     public double add(double number1, double number2){
