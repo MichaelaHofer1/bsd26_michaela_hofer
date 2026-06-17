@@ -8,7 +8,7 @@
         </Console>
 
         <File name           ="MyFile"
-              fileName       ="logs/all.log"
+              fileName       ="logs/myapp.log"
               immediateFlush ="false"
               append         ="true">
             <PatternLayout pattern="%d{yyy-MM-dd HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
