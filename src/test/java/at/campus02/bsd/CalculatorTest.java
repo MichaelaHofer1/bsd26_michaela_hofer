@@ -1,7 +1,3 @@
-// description: JUnit testing of the basic arithmetic methods in the calculator class
-// Author:      Michaela Hofer
-// last-change: 25-06-2026
-
 package at.campus02.bsd;
 
 import org.junit.jupiter.api.BeforeEach;
@@ -10,6 +6,11 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
+/**
+ * JUnit testing of the basic arithmetic methods in the calculator class
+ *
+ * @author Michaela Hofer
+ */
 public class CalculatorTest {
     private Calculator calc;
 

@@ -87,7 +87,7 @@ public class Calculator {
 
 
     /**
-     * Thsi method returns the factorial of a number
+     * This method returns the factorial of a number
      *
      * @param num the number that we want to know the factorial of
      * @return the factorial of the num
