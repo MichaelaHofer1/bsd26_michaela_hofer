@@ -1,9 +1,14 @@
 // Description: Main class, calls the calculator methods
 // Author:      Michaela Hofer
-// last-change: 17-06-2026
+// last-change: 25-06-2026
 
 package at.campus02.bsd;
 
+/**
+ * The main class which calls the methods of the calculator and prints them to the console
+ *
+ * @author Michaela Hofer
+ */
 public class Main {
     public static void main(String[] args) {
         Calculator calculator = new Calculator();
