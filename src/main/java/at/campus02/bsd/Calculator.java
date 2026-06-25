@@ -1,6 +1,6 @@
 // description: basic calculator class
 // Author:      Michaela Hofer
-// las-change:  17-06-2026
+// last-change:  17-06-2026
 
 package at.campus02.bsd;
 
@@ -43,5 +43,11 @@ public class Calculator {
 
     public void logDebug(double num1, double num2){
         logger.debug("Parameter 1: {}, Parameter 2: {}", num1, num2);
+    }
+
+
+    public int factorial(){
+
+        return 0;
     }
 }
