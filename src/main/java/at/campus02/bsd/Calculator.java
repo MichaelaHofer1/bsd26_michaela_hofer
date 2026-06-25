@@ -46,8 +46,21 @@ public class Calculator {
     }
 
 
-    public int factorial(){
+    public int factorial(int num){
+        int result = 1;
 
-        return 0;
+        if(num < 0) {
+            num = num * (-1);
+        }
+
+        if(num == 0 || num == 1){
+            return 1;
+        }
+
+        for (int i = 1; i <= num; i++) {
+            result = result * i;
+        }
+
+        return result;
     }
 }
